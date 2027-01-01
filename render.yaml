@@ -13,3 +13,5 @@ services:
         sync: false
       - key: TINYFISH_API_KEY
         sync: false
+      - key: VITE_API_URL
+        value: https://neurotrack-mor2.onrender.com
