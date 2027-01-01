@@ -452,20 +452,22 @@ export function CursorGlow() {
   const reduced = usePrefersReducedMotion();
   if (!fine || reduced) return null;
   return (
-    <GlowCursor
-      color="rgba(100, 23, 47, 0.10)"
-      secondaryColor="rgba(183, 123, 85, 0.08)"
-      intensity={0.25}
-      glow={0.35}
-      hotspot={0}
-      trailWidth={14}
-      quality="low"
-      maxDevicePixelRatio={1.5}
-      blendMode="normal"
-      clickBurst={false}
-      grain={0}
-      enabled
-      aria-hidden="true"
-    />
+    <div className="cursor-glow-layer" aria-hidden="true">
+      <GlowCursor
+        color="rgba(100, 23, 47, 0.10)"
+        secondaryColor="rgba(183, 123, 85, 0.08)"
+        intensity={0.25}
+        glow={0.35}
+        hotspot={0}
+        trailWidth={14}
+        quality="low"
+        maxDevicePixelRatio={1.5}
+        blendMode="normal"
+        clickBurst={false}
+        grain={0}
+        enabled
+        aria-hidden="true"
+      />
+    </div>
   );
 }

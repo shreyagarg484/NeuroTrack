@@ -186,6 +186,19 @@ html, body { overflow-x: hidden; }
   .nt-mobile-menu { display: none !important; }
 }
 
+/* Cursor glow is a fixed overlay so it never enters the app-shell flex flow */
+.cursor-glow-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  overflow: hidden;
+  pointer-events: none;
+}
+.cursor-glow-layer .glow-cursor {
+  width: 100%;
+  height: 100%;
+}
+
 /* Animated content must never create horizontal overflow */
 .animated-content, [data-animated-content] { max-width: 100%; }
 
